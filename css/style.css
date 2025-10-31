@@ -1,0 +1,39 @@
+/* --- Google Fonts --- */
+@import url("http://fonts.googleapis.com/css?family=Open+Sans:400,300,700|Poppins:400,700");
+
+/* --- Components design --- */
+@import url("components/navbar.css");
+
+/* --- Fonts & colors --- */
+body {
+  font-family: "Open Sans", "Helvetica", "sans-serif";
+  margin: 0;
+}
+h1, h2, h3 {
+  font-family: "Poppins", "sans-serif";
+}
+.text-center {
+  text-align: center;
+}
+
+.red {
+  color: red;
+}
+
+.green {
+  color: green;
+}
+
+.selected {
+  --selection-color: rgb(182, 182, 253);
+  background-color: var(--selection-color);
+  border: var(--selection-color);
+}
+
+.selected[data-instrument="Guitar"] {
+  --selection-color: rgb(253, 182, 182);
+}
+
+.selected[data-instrument="Nose"] {
+  --selection-color: rgb(253, 242, 182);
+}
